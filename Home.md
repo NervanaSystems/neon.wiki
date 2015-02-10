@@ -15,7 +15,7 @@ After you have received instructions to ssh to demo.nervanasys.com, please follo
    * export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/Users/nerv/cuda-convnet2/cudanet
 9. Run an example
    * bin/neon examples/convnet/mnist-small.yaml
-   * More details in the neon README, and [online docs](framework.nervanasys.com/docs/latest)
+   * More details in the neon README, and [online docs](http://framework.nervanasys.com/docs/latest)
 
 ### Setting up virtualenv
 
