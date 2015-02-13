@@ -13,5 +13,7 @@ format is plain-text and can be edited to change various aspects of the model.
 See the `ANNOTATED_EXAMPLE.yaml` for some of the definitions and choices
 possible.
 
-Additional documentation is also availble from the
+Additional documentation is also available from the
 [online docs](http://framework.nervanasys.com/docs/latest)
+
+If you'd prefer to have your own installation (to add new models, datasets, and so forth), check out the [[Installation|Installation]] page.
