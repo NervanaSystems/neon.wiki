@@ -14,8 +14,8 @@ See the `ANNOTATED_EXAMPLE.yaml` for some of the definitions and choices
 possible.
 
 Additional documentation is also available from the
-[online docs](http://framework.nervanasys.com/docs/latest)
-Username: nfuser
+[online docs](http://framework.nervanasys.com/docs/latest) <br>
+Username: nfuser <br>
 Passwd: deepnf
 
 If you'd prefer to have your own installation (to add new models, datasets, and so forth), check out the [[Installation|Installation]] page.
