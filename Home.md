@@ -2,7 +2,7 @@
 ## Getting started with neon on demo.nervanasys.com
 
 After you have received login information to access demo.nervanasys.com, please
-execute the following to login and train your first model.
+execute the following to login and train your first model (email demo@nervanasys.com for access if you don't have an account).
 
 1. log into the demo box: `ssh your_username@demo.nervanasys.com`
 2. Train your first 3 layer multi-layer perceptron model on the MNIST digit
@@ -15,5 +15,8 @@ possible.
 
 Additional documentation is also available from the
 [online docs](http://framework.nervanasys.com/docs/latest)
+Username: nfuser
+Passwd: deepnf
 
 If you'd prefer to have your own installation (to add new models, datasets, and so forth), check out the [[Installation|Installation]] page.
+
