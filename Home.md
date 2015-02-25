@@ -8,7 +8,8 @@ execute the following to login and train your first model (email demo@nervanasys
 2. Train your first 3 layer multi-layer perceptron model on the MNIST digit
    dataset: `neon neon_examples/mlp/mnist-small.yaml`
 
-There are lots of other examples under the `examples` directory.  The YAML
+There are lots of other examples under the `neon_examples` directory on the demo box 
+(mirrors what comes distributed with neon in the `examples` directory_.  The YAML
 format is plain-text and can be edited to change various aspects of the model.
 See the `ANNOTATED_EXAMPLE.yaml` for some of the definitions and choices
 possible.
