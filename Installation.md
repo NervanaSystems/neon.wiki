@@ -11,15 +11,17 @@ page.
 2. Add ssh key `~/.ssh/id_rsa.pub` to your github account
 3. `git clone git@github.com:NervanaSystems/neon.git`
 4. `cd neon`
-5. Switch to a tagged release (optional): `git checkout v0.7.0`
-6. Setup and activate python virtualenv (highly recommended on shared systems
-   like the demo box, instructions can be found below)
-7. `make install`
-8. if you want to run GPU examples:
-   * `export PYTHONPATH=./:/Users/nerv/cuda-convnet2`
-   * `export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/Users/nerv/cuda-convnet2/cudanet`
+5. Switch to a tagged release (optional): `git checkout v0.7.1`
+6. Setup virtualenv (instructions can be found below)
+7. Activate your virtualenv: `. .venv/bin/activate`
+8. Run either `make install` (or `make develop` if you plan on making source code changes
+   and don't want to reinstall neon each time).  This will take a few minutes the first
+   time as dependencies are installed.
+   * if you want to run via the GPU, you'll need to add `-e GPU=1` to your `make` call
+   * if you want to run tests, or build docs, etc. you'll need to add `-e DEV=1` to your `make` call
+   * if you want to run in parallel, you'll need to add `-e DIST=1` to your `make` call
 9. Run an example
-   * `bin/neon examples/convnet/mnist-small.yaml`
+   * `neon examples/convnet/mnist-small.yaml`
    * More details in the neon `README.md`, and [online docs](http://framework.nervanasys.com/docs/latest)
 
 
