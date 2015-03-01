@@ -17,9 +17,13 @@ page.
 8. Run either `make install` (or `make develop` if you plan on making source code changes
    and don't want to reinstall neon each time).  This will take a few minutes the first
    time as dependencies are installed.
-   * if you want to run via the GPU, you'll need to add `-e GPU=1` to your `make` call
    * if you want to run tests, or build docs, etc. you'll need to add `-e DEV=1` to your `make` call
    * if you want to run in parallel, you'll need to add `-e DIST=1` to your `make` call
+   * if you want to run via the GPU, you'd typically add `-e GPU=1` to your `make` call.  However our cuda-convnet2   
+     fork currently makes some assumptions so can only be installed once (system-wide).  If you want to run GPU 
+     examples, after the `make` command completes, run: 
+     `ln -s /usr/local/lib/python2.7/dist-packages/cudanet .venv/lib/python2.7/site-packages/` from the top-level
+     neon directory.
 9. Run an example
    * `neon examples/convnet/mnist-small.yaml`
    * More details in the neon `README.md`, and [online docs](http://framework.nervanasys.com/docs/latest)
