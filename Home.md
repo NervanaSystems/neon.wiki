@@ -1,1 +1,1 @@
-Full documentation is available from: http://framework.nervanasys.com/docs/latest/index.html
+Full documentation including installation and usage instructions and more is available from: http://neon.nervanasys.com/docs/latest/index.html
