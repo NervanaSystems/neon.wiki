@@ -7,4 +7,4 @@
 ##Googlenet
 
 #Image Captioning
-##CNN + LSTM
+##LSTM
