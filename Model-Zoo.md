@@ -7,4 +7,6 @@
 ##Googlenet
 
 #Image Captioning
-##LSTM
+LSTM image captioning model based on CVPR 2015 paper "Show and tell: A neural image caption generator" and code from Karpathy's [NeuralTalk](https://github.com/karpathy/neuraltalk).
+Models:
+* [LSTM-flickr8k](https://gist.github.com/jcoreyes/7e76e90664f935c6f65d) Single layer lstm trained on flickr8k dataset. 54.2/32.6/19.3/12.3
