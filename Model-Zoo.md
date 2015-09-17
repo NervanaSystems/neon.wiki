@@ -7,7 +7,7 @@
 ##Googlenet
 
 #Image Captioning
-LSTM image captioning model based on CVPR 2015 paper "[Show and tell: A neural image caption generator](http://arxiv.org/abs/1411.4555)" 
+LSTM image captioning model based on [CVPR 2015 paper](http://arxiv.org/abs/1411.4555): 
 
     Show and tell: A neural image caption generator.
     O. Vinyals, A. Toshev, S. Bengio, and D. Erhan.  
