@@ -36,8 +36,6 @@ Nature 518, 529–533 (26 February 2015)
 ```
 
 
-An implementation of a Deep Q
-
 #Image Captioning
 LSTM image captioning model based on [CVPR 2015 paper](http://arxiv.org/abs/1411.4555): 
 
