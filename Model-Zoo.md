@@ -2,7 +2,7 @@
 
 ##Alexnet
 
-An implementation of an image classification model based on [Krizhevsky,Sutskever, Hinton 2012](http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks).
+An implementation of an image classification model based on [Krizhevsky, Sutskever and Hinton 2012](http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks).
 
 Model script and weights can be found at [Alexnet neon](https://gist.github.com/nervetumer/64fe5ea27569c9042d8b).
 
