@@ -21,6 +21,17 @@ pp. 1097-1105, 2012
 Coming soon
 
 ## Googlenet
+This is an implementation of the GoogLeNet model for image classification described in [Szegedy et. al. 2014](http://arxiv.org/pdf/1409.4842.pdf).
+
+Model script and weights can be found at [googlenet_neon](https://gist.github.com/nervetumer/060906e4b91dce6a5a91).
+
+Citation:
+```
+Going deeper with convolutions
+Szegedy, Christian; Liu, Wei; Jia, Yangqing; Sermanet, Pierre; Reed, Scott; Anguelov, Dragomir; 
+Erhan, Dumitru; Vanhoucke, Vincent; Rabinovich, Andrew
+arXiv:1409.4842
+```
 
 #Deep reinforcement learning
 
