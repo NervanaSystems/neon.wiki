@@ -69,7 +69,6 @@ Facebook's baseline GRU/LSTM model on the bAbI dataset.
 
 Model, weights, and instructions can be found [here](https://gist.github.com/SNagappan/a7be6ce6e75c36c7406e).
 
-Citation
 ```
 https://research.facebook.com/researchers/1543934539189348
 ```
