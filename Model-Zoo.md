@@ -62,3 +62,17 @@ and code from Karpathy's [NeuralTalk](https://github.com/karpathy/neuraltalk).
 
 Models:
 * [LSTM-flickr8k](https://gist.github.com/jcoreyes/7e76e90664f935c6f65d): Single layer 512 hidden unit LSTM trained on flickr8k dataset.
+
+#Question Answering
+##bAbI
+Facebook's baseline GRU/LSTM model on the bAbI dataset.
+
+Model, weights, and instructions can be found [here](https://gist.github.com/SNagappan/a7be6ce6e75c36c7406e).
+
+Citation
+```
+https://research.facebook.com/researchers/1543934539189348
+```
+```
+Weston, Jason, et al. "Towards AI-complete question answering: a set of prerequisite toy tasks." arXiv preprint arXiv:1502.05698 (2015).
+```
