@@ -75,3 +75,20 @@ https://research.facebook.com/researchers/1543934539189348
 ```
 Weston, Jason, et al. "Towards AI-complete question answering: a set of prerequisite toy tasks." arXiv preprint arXiv:1502.05698 (2015).
 ```
+
+#Video
+##C3D
+C3D model trained on UCF101 dataset.
+
+Model, weights, and instructions can be found [here](https://gist.github.com/SNagappan/304446c6c2f7afe29629).
+
+```
+Learning Spatiotemporal Features with 3D Convolutional Networks
+http://arxiv.org/pdf/1412.0767v4.pdf
+```
+```
+http://vlg.cs.dartmouth.edu/c3d/
+```
+```
+https://github.com/facebook/C3D
+```
