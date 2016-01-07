@@ -76,6 +76,18 @@ https://research.facebook.com/researchers/1543934539189348
 Weston, Jason, et al. "Towards AI-complete question answering: a set of prerequisite toy tasks." arXiv preprint arXiv:1502.05698 (2015).
 ```
 
+#Sentiment classification
+##IMDB
+LSTM model for solving the IMDB sentiment classification task.
+
+Model, weights, and instructions can be found [here]().
+
+```
+When Are Tree Structures Necessary for Deep Learning of Representations?
+Jiwei Li, Dan Jurafsky and Eduard Hovy
+http://arxiv.org/pdf/1503.00185v1.pdf
+```
+
 #Video
 ##C3D
 C3D model trained on UCF101 dataset.
