@@ -80,7 +80,7 @@ Weston, Jason, et al. "Towards AI-complete question answering: a set of prerequi
 ##IMDB
 LSTM model for solving the IMDB sentiment classification task.
 
-Model, weights, and instructions can be found [here]().
+Model, weights, and instructions can be found [here](https://gist.github.com/nervetumer/e67bab94d4ed1fb9207e).
 
 ```
 When Are Tree Structures Necessary for Deep Learning of Representations?
