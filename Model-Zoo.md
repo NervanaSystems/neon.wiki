@@ -10,9 +10,9 @@ Model script and weights can be found at [Alexnet neon](https://gist.github.com/
 Citation:
 ```
 ImageNet Classification with Deep Convolutional Neural Networks
-Alex Krizhevsky and Sutskever, Ilya and Geoffrey E. Hinton
+Alex Krizhevsky, Ilya Sutskever and Geoffrey E. Hinton
 Advances in Neural Information Processing Systems 25
-eds.F. Pereira and C.J.C. Burges and L. Bottou and K.Q. Weinberger
+eds.F. Pereira, C.J.C. Burges, L. Bottou and K.Q. Weinberger
 pp. 1097-1105, 2012
 ```
 
