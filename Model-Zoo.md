@@ -50,6 +50,17 @@ Human-level control through deep reinforcement learning
 Nature 518, 529–533 (26 February 2015)
 ```
 
+#Cifar10
+
+##AllCNN
+An implementation of a deep convolutional neural network model inspired by the paper [Springenberg, Dosovitskiy, Brox, Riedmiller 2014](http://arxiv.org/abs/1412.6806). 
+
+Model script and weights can be found at [cifar10_allcnn neon](https://gist.github.com/wconstab/7a5551b4a83936b43da9).
+
+Citation:
+```
+Jost Tobias Springenberg,  Alexey Dosovitskiy, Thomas Brox and Martin A. Riedmiller. Striving for Simplicity: The All Convolutional Net. arXiv preprint arXiv:1412.6806, 2014.
+```
 
 #Image Captioning
 LSTM image captioning model based on [CVPR 2015 paper](http://arxiv.org/abs/1411.4555): 
