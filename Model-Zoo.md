@@ -59,7 +59,9 @@ Model script and weights can be found at [cifar10_allcnn neon](https://gist.gith
 
 Citation:
 ```
-Jost Tobias Springenberg,  Alexey Dosovitskiy, Thomas Brox and Martin A. Riedmiller. Striving for Simplicity: The All Convolutional Net. arXiv preprint arXiv:1412.6806, 2014.
+Jost Tobias Springenberg,  Alexey Dosovitskiy, Thomas Brox and Martin A. Riedmiller. 
+Striving for Simplicity: The All Convolutional Net. 
+arXiv preprint arXiv:1412.6806, 2014.
 ```
 
 #Image Captioning
