@@ -34,8 +34,17 @@ arXiv:1409.4842
 
 ##VGG
 
-Coming soon
+We have adapted the 16 and 19 layer VGG model that is available for Caffe for use with neon.  
 
+Model script and weights can be found at [neon VGG]().
+
+Citation:
+
+```
+Very Deep Convolutional Networks for Large-Scale Image Recognition
+K. Simonyan, A. Zisserman
+arXiv:1409.1556
+```
 
 #Deep reinforcement learning
 
