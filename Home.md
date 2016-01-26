@@ -6,3 +6,12 @@ Full documentation including installation and usage instructions and more is ava
 ## Model Zoo
 
 We have many common and state of the art deep learning models ready for use with neon.  They can be found in our [model zoo](https://github.com/NervanaSystems/neon/wiki/Model-Zoo).
+
+## Resources
+
+* Benchmarks by [Facebook](https://github.com/soumith/convnet-benchmarks) and [Baidu](http://svail.github.io/rnn_perf/)
+* neon [examples](https://github.com/NervanaSystems/neon/tree/master/examples)
+* neon [tutorials](http://neon.nervanasys.com/docs/latest/introductory_resources.html) and [docs](http://neon.nervanasys.com/)
+* [video](https://youtu.be/3lTti-RmeQQ) tutorial
+    * [iPython Notebooks](https://github.com/NervanaSystems/meetup) used in the tutorial
+* [Neon users](https://groups.google.com/forum/#!forum/neon-users) group
