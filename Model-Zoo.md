@@ -131,7 +131,7 @@ https://github.com/facebook/C3D
 ##Fast-RCNN
 Fast-RCNN model trained on PASCAL VOC dataset. The CNN layers are seeded by a [Alexnet pre-trained in neon](https://gist.github.com/nervetumer/64fe5ea27569c9042d8b) using ImageI1K dataset.
 
-Model, weights, and instructions can be found at [here]().
+Model, weights, and instructions can be found at [here](https://gist.github.com/yinyinl/d12a82dc11df79067740).
 
 Citation:
 ```
