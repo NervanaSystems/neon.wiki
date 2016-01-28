@@ -1,6 +1,36 @@
-#Imagenet
+#Image classification
 
-##Alexnet
+##ImageNet
+
+### Googlenet
+This is an implementation of the GoogLeNet model for image classification described in [Szegedy et. al. 2014](http://arxiv.org/pdf/1409.4842.pdf).
+
+Model script and weights can be found at [googlenet_neon](https://gist.github.com/nervetumer/060906e4b91dce6a5a91).
+
+Citation:
+```
+Going deeper with convolutions
+Szegedy, Christian; Liu, Wei; Jia, Yangqing; Sermanet, Pierre;
+Reed, Scott; Anguelov, Dragomir; Erhan, Dumitru; Vanhoucke, Vincent;
+Rabinovich, Andrew
+arXiv:1409.4842
+```
+
+###VGG
+
+We have adapted the 16 and 19 layer VGG model that is available for Caffe for use with neon.  
+
+Model script and weights can be found at [neon VGG](https://gist.github.com/nervetumer/98c5762a9f71cf5027ee).
+
+Citation:
+
+```
+Very Deep Convolutional Networks for Large-Scale Image Recognition
+K. Simonyan, A. Zisserman
+arXiv:1409.1556
+```
+
+###Alexnet
 
 An implementation of an image classification model based on [Krizhevsky, Sutskever and Hinton 2012](http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks).
 
@@ -16,52 +46,9 @@ eds.F. Pereira, C.J.C. Burges, L. Bottou and K.Q. Weinberger
 pp. 1097-1105, 2012
 ```
 
+##Cifar10
 
-## Googlenet
-This is an implementation of the GoogLeNet model for image classification described in [Szegedy et. al. 2014](http://arxiv.org/pdf/1409.4842.pdf).
-
-Model script and weights can be found at [googlenet_neon](https://gist.github.com/nervetumer/060906e4b91dce6a5a91).
-
-Citation:
-```
-Going deeper with convolutions
-Szegedy, Christian; Liu, Wei; Jia, Yangqing; Sermanet, Pierre;
-Reed, Scott; Anguelov, Dragomir; Erhan, Dumitru; Vanhoucke, Vincent;
-Rabinovich, Andrew
-arXiv:1409.4842
-```
-
-
-##VGG
-
-We have adapted the 16 and 19 layer VGG model that is available for Caffe for use with neon.  
-
-Model script and weights can be found at [neon VGG](https://gist.github.com/nervetumer/98c5762a9f71cf5027ee).
-
-Citation:
-
-```
-Very Deep Convolutional Networks for Large-Scale Image Recognition
-K. Simonyan, A. Zisserman
-arXiv:1409.1556
-```
-
-#Deep reinforcement learning
-
-An implementation of a deep Q-network that can learn to play video games based on [Mnih et. al. Nature 2015](http://www.nature.com/nature/journal/v518/n7540/full/nature14236.html).
-
-This was developed by Tambet Matiisen at University of Tartu in Estonia.  Code and instructions for use can be found at [simple_dqn](https://github.com/tambetm/simple_dqn).  Trained model snapshots are provided in the repo as well ([link to snapshots](https://github.com/tambetm/simple_dqn/tree/master/snapshots)).
-
-Citation:
-```
-V. Mnih et. al.
-Human-level control through deep reinforcement learning
-Nature 518, 529–533 (26 February 2015)
-```
-
-#Cifar10
-
-##AllCNN
+###AllCNN
 An implementation of a deep convolutional neural network model inspired by the paper [Springenberg, Dosovitskiy, Brox, Riedmiller 2014](http://arxiv.org/abs/1412.6806). 
 
 Model script and weights can be found at [cifar10_allcnn neon](https://gist.github.com/wconstab/7a5551b4a83936b43da9).
@@ -71,6 +58,22 @@ Citation:
 Jost Tobias Springenberg,  Alexey Dosovitskiy, Thomas Brox and Martin A. Riedmiller. 
 Striving for Simplicity: The All Convolutional Net. 
 arXiv preprint arXiv:1412.6806, 2014.
+```
+
+#Object localization
+
+##Fast-RCNN
+Fast-RCNN model trained on PASCAL VOC dataset. The CNN layers are seeded by a [Alexnet pre-trained in neon](https://gist.github.com/nervetumer/64fe5ea27569c9042d8b) using ImageI1K dataset.
+
+Model, weights, and instructions can be found at [here](https://gist.github.com/yinyinl/d12a82dc11df79067740).
+
+Citation:
+```
+Fast R-CNN
+http://arxiv.org/pdf/1504.08083v2.pdf
+```
+```
+https://github.com/rbgirshick/fast-rcnn
 ```
 
 #Image Captioning
@@ -85,7 +88,20 @@ and code from Karpathy's [NeuralTalk](https://github.com/karpathy/neuraltalk).
 Models:
 * [LSTM-flickr8k](https://gist.github.com/jcoreyes/7e76e90664f935c6f65d): Single layer 512 hidden unit LSTM trained on flickr8k dataset.
 
-#Question Answering
+#Deep reinforcement learning
+
+An implementation of a deep Q-network that can learn to play video games based on [Mnih et. al. Nature 2015](http://www.nature.com/nature/journal/v518/n7540/full/nature14236.html).
+
+This was developed by Tambet Matiisen at University of Tartu in Estonia.  Code and instructions for use can be found at [simple_dqn](https://github.com/tambetm/simple_dqn).  Trained model snapshots are provided in the repo as well ([link to snapshots](https://github.com/tambetm/simple_dqn/tree/master/snapshots)).
+
+Citation:
+```
+V. Mnih et. al.
+Human-level control through deep reinforcement learning
+Nature 518, 529–533 (26 February 2015)
+```
+
+#NLP: Question Answering
 ##bAbI
 Facebook's baseline GRU/LSTM model on the bAbI dataset.
 
@@ -98,7 +114,7 @@ https://research.facebook.com/researchers/1543934539189348
 Weston, Jason, et al. "Towards AI-complete question answering: a set of prerequisite toy tasks." arXiv preprint arXiv:1502.05698 (2015).
 ```
 
-#Sentiment classification
+#NLP: Sentiment classification
 ##IMDB
 LSTM model for solving the IMDB sentiment classification task.
 
@@ -127,17 +143,3 @@ http://vlg.cs.dartmouth.edu/c3d/
 https://github.com/facebook/C3D
 ```
 
-#Object localization
-##Fast-RCNN
-Fast-RCNN model trained on PASCAL VOC dataset. The CNN layers are seeded by a [Alexnet pre-trained in neon](https://gist.github.com/nervetumer/64fe5ea27569c9042d8b) using ImageI1K dataset.
-
-Model, weights, and instructions can be found at [here](https://gist.github.com/yinyinl/d12a82dc11df79067740).
-
-Citation:
-```
-Fast R-CNN
-http://arxiv.org/pdf/1504.08083v2.pdf
-```
-```
-https://github.com/rbgirshick/fast-rcnn
-```
