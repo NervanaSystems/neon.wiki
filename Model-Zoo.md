@@ -126,3 +126,18 @@ http://vlg.cs.dartmouth.edu/c3d/
 ```
 https://github.com/facebook/C3D
 ```
+
+#Object localization
+##Fast-RCNN
+Fast-RCNN model trained on PASCAL VOC dataset. The CNN layers are seeded by a Alexnet pre-trained in neon using ImageI1K dataset.
+
+Model, weights, and instructions can be found at [here]().
+
+Citation:
+```
+Fast R-CNN
+http://arxiv.org/pdf/1504.08083v2.pdf
+```
+```
+https://github.com/rbgirshick/fast-rcnn
+```
