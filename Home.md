@@ -16,6 +16,6 @@ We have many common and state of the art deep learning models ready for use with
     * [iPython Notebooks](https://github.com/NervanaSystems/meetup) used in the tutorial
 * [Neon users](https://groups.google.com/forum/#!forum/neon-users) group
 * [Blog posts](http://www.nervanasys.com/blog/)
-    * [Deep Reinforcement Learning with neon](http://www.nervanasys.com/deep-reinforcement-learning-with-neon/)
-    * [Neon with Multi-GPU on Nervana cloud](http://www.nervanasys.com/faster-training-in-neon-with-multiple-gpus-on-the-nervana-cloud/)
+    * [Deep Reinforcement Learning with neon](http://www.nervanasys.com/deep-reinforcement-learning-with-neon/): Train neural networks to play Atari games
+    * [Neon with Multi-GPU on Nervana cloud](http://www.nervanasys.com/faster-training-in-neon-with-multiple-gpus-on-the-nervana-cloud/): Train neural nets 7.2x faster with multiple GPUs
     
