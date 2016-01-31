@@ -1,4 +1,4 @@
-##neon
+##Docs & Installation
 
 Full documentation including installation and usage instructions and more is available from: http://neon.nervanasys.com/docs/latest/index.html
 
