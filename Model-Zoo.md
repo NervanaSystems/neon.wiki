@@ -48,6 +48,18 @@ pp. 1097-1105, 2012
 
 ##Cifar10
 
+###Deep Residual Network
+An implementation of deep residual networks as described in [He, Zhang, Ren, Sun 2015](http://arxiv.org/abs/1512.03385).
+
+Model script and weights can be found at [cifar10_msra neon](https://github.com/apark263/cfmz).
+
+Citation:
+```
+Kaiming He, Xiangyu Zhang, Shaoqing Ren, Jian Sun.
+Deep Residual Learning for Image Recognition
+arXiv preprint arXiv:1512.03385, 2015.
+```
+
 ###AllCNN
 An implementation of a deep convolutional neural network model inspired by the paper [Springenberg, Dosovitskiy, Brox, Riedmiller 2014](http://arxiv.org/abs/1412.6806). 
 
@@ -142,4 +154,3 @@ http://vlg.cs.dartmouth.edu/c3d/
 ```
 https://github.com/facebook/C3D
 ```
-
