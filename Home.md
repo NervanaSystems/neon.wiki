@@ -19,5 +19,8 @@ We have many common and state of the art deep learning models ready for use with
     * [Deep Reinforcement Learning with neon](http://www.nervanasys.com/deep-reinforcement-learning-with-neon/): Train neural networks to play Atari games
     * [Neon with Multi-GPU on Nervana cloud](http://www.nervanasys.com/faster-training-in-neon-with-multiple-gpus-on-the-nervana-cloud/): Train neural nets 7.2x faster with multiple GPUs
     * [Neon on Kepler/AWS vs Titan/Nervana Cloud](http://www.nervanasys.com/neon-v1-2-release-kepler-aws-support-are-back-deep-resnets-and-more/): Train neural nets 70x faster on the Nervana cloud vs. AWS
+* [Kaggle](https://www.kaggle.com/competitions) competitions using neon
+    * [Whale challenge](https://github.com/anlthms/whale-2015)
+    * [BCI challenge](https://www.kaggle.com/anlthms/grasp-and-lift-eeg-detection/convnet-0-89)
 * [Demos](https://www.youtube.com/playlist?list=PLXAoLgwZtKciSirfuEWNacPhxCBTiNY2T) of neon capabilities including speech, video and reinforcement learning
     
