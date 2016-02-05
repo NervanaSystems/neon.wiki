@@ -88,6 +88,15 @@ http://arxiv.org/pdf/1504.08083v2.pdf
 https://github.com/rbgirshick/fast-rcnn
 ```
 
+#Scene Classification
+
+##Deep ResNet on (mini-)Places2
+
+Implementation of a [deep residual network](http://arxiv.org/abs/1512.03385) applied to Mini-Places2.
+
+Model, weights, and instructions can be found at [here](https://github.com/hunterlang/mpmz/).
+
+
 #Image Captioning
 LSTM image captioning model based on [CVPR 2015 paper](http://arxiv.org/abs/1411.4555): 
 
