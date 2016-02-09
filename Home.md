@@ -23,4 +23,5 @@ We have many common and state of the art deep learning models ready for use with
     * [Whale challenge](https://github.com/anlthms/whale-2015)
     * [BCI challenge](https://www.kaggle.com/anlthms/grasp-and-lift-eeg-detection/convnet-0-89)
 * [Demos](https://www.youtube.com/playlist?list=PLXAoLgwZtKciSirfuEWNacPhxCBTiNY2T) of neon capabilities including speech, video and reinforcement learning
+* Convert Caffe models to neon [caffe2neon](https://github.com/NervanaSystems/caffe2neon)
     
