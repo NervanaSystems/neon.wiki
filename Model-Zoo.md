@@ -128,9 +128,9 @@ Facebook's baseline GRU/LSTM model on the bAbI dataset.
 
 Model, weights, and instructions can be found [here](https://gist.github.com/nervanazoo/3277f9fafd429cb41081).
 
-```
-https://research.facebook.com/researchers/1543934539189348
-```
+
+[Facebook research link](https://research.facebook.com/researchers/1543934539189348)
+
 ```
 Weston, Jason, et al. "Towards AI-complete question answering: a set of prerequisite toy tasks." arXiv preprint arXiv:1502.05698 (2015).
 ```
