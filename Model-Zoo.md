@@ -5,7 +5,7 @@
 ### Googlenet
 This is an implementation of the GoogLeNet model for image classification described in [Szegedy et. al. 2014](http://arxiv.org/pdf/1409.4842.pdf).
 
-Model script and weights can be found at [googlenet_neon](https://gist.github.com/nervetumer/060906e4b91dce6a5a91).
+Model script and weights can be found at [googlenet_neon](https://gist.github.com/nervanazoo/2e5be01095e935e90dd8).
 
 Citation:
 ```
