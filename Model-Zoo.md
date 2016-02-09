@@ -34,7 +34,7 @@ arXiv:1409.1556
 
 An implementation of an image classification model based on [Krizhevsky, Sutskever and Hinton 2012](http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks).
 
-Model script and weights can be found at [Alexnet neon](https://gist.github.com/nervetumer/64fe5ea27569c9042d8b).
+Model script and weights can be found at [Alexnet neon](https://gist.github.com/nervanazoo/14bb75d2bb5f20d9c482).
 
 
 Citation:
