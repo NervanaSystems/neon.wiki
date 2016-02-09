@@ -63,7 +63,7 @@ arXiv preprint arXiv:1512.03385, 2015.
 ###AllCNN
 An implementation of a deep convolutional neural network model inspired by the paper [Springenberg, Dosovitskiy, Brox, Riedmiller 2014](http://arxiv.org/abs/1412.6806). 
 
-Model script and weights can be found at [cifar10_allcnn neon](https://gist.github.com/wconstab/7a5551b4a83936b43da9).
+Model script and weights can be found at [cifar10_allcnn neon](https://gist.github.com/nervanazoo/47198f475260e77f64fe).
 
 Citation:
 ```
