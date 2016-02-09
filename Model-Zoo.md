@@ -20,7 +20,7 @@ arXiv:1409.4842
 
 We have adapted the 16 and 19 layer VGG model that is available for Caffe for use with neon.  
 
-Model script and weights can be found at [neon VGG](https://gist.github.com/nervetumer/98c5762a9f71cf5027ee).
+Model script and weights can be found at [neon VGG](https://gist.github.com/nervanazoo/e74ebe6418852f547aa8).
 
 Citation:
 
