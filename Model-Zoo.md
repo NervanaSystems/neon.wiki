@@ -107,7 +107,7 @@ LSTM image captioning model based on [CVPR 2015 paper](http://arxiv.org/abs/1411
 and code from Karpathy's [NeuralTalk](https://github.com/karpathy/neuraltalk).
 
 Models:
-* [LSTM-flickr8k](https://gist.github.com/jcoreyes/7e76e90664f935c6f65d): Single layer 512 hidden unit LSTM trained on flickr8k dataset.
+* [LSTM-flickr8k](https://gist.github.com/nervanazoo/9b276eaee644d723f4b6): Single layer 512 hidden unit LSTM trained on flickr8k dataset.
 
 #Deep reinforcement learning
 
