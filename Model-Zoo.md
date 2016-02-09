@@ -126,7 +126,7 @@ Nature 518, 529–533 (26 February 2015)
 ##bAbI
 Facebook's baseline GRU/LSTM model on the bAbI dataset.
 
-Model, weights, and instructions can be found [here](https://gist.github.com/SNagappan/a7be6ce6e75c36c7406e).
+Model, weights, and instructions can be found [here](https://gist.github.com/nervanazoo/3277f9fafd429cb41081).
 
 ```
 https://research.facebook.com/researchers/1543934539189348
