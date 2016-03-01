@@ -5,7 +5,7 @@ Full documentation including installation and usage instructions and more is ava
 
 ## Model Zoo
 
-We have many common and state of the art deep learning models ready for use with neon.  They can be found in our [model zoo](https://github.com/NervanaSystems/neon/wiki/Model-Zoo).
+We have many common and state of the art deep learning models ready for use with neon.  They can be found in our [model zoo](https://github.com/nervanazoo/NervanaModelZoo).
 
 ## Resources
 
