@@ -26,5 +26,7 @@
 7. make -f Makefile.Windows7 sysinstall
 8. Try example:
 
-```cd examples
-python mnist_mlp.py```
+```
+cd examples
+python mnist_mlp.py
+```
