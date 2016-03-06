@@ -14,6 +14,7 @@ We have many common and state of the art deep learning models ready for use with
 * neon [tutorials](http://neon.nervanasys.com/docs/latest/tutorials.html) and [docs](http://neon.nervanasys.com/)
 * [video](https://youtu.be/3lTti-RmeQQ) tutorial
     * [iPython Notebooks](https://github.com/NervanaSystems/meetup) used in the tutorial
+    * [Slides](http://www.slideshare.net/nervanasys/presentations) from meet-ups & presentations
 * [Neon users](https://groups.google.com/forum/#!forum/neon-users) group
 * [Blog posts](http://www.nervanasys.com/blog/)
     * [Deep Reinforcement Learning with neon](http://www.nervanasys.com/deep-reinforcement-learning-with-neon/): Train neural networks to play Atari games
