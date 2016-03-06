@@ -19,7 +19,7 @@ We have many common and state of the art deep learning models ready for use with
     * [Deep Reinforcement Learning with neon](http://www.nervanasys.com/deep-reinforcement-learning-with-neon/): Train neural networks to play Atari games
     * [Neon with Multi-GPU on Nervana cloud](http://www.nervanasys.com/faster-training-in-neon-with-multiple-gpus-on-the-nervana-cloud/): Train neural nets 7.2x faster with multiple GPUs
     * [Neon on Kepler/AWS vs Titan/Nervana Cloud](http://www.nervanasys.com/neon-v1-2-release-kepler-aws-support-are-back-deep-resnets-and-more/): Train neural nets 70x faster on the Nervana cloud vs. AWS
-    * [Neon v1.3 with Winograd achieves 2-3x speedups over cuDNN v4](http://www.nervanasys.com/winograd/)
+    * [Neon with Winograd achieves 2-3x speedups over cuDNN v4](http://www.nervanasys.com/winograd/)
 * Enterprises use-cases
     * [Convolutional Autoencoders for localizing stem-ground contact points in precision agriculture](http://www.nervanasys.com/customer-focus-blue-river-and-the-future-of-agricultural-robotics/)
 * [Kaggle](https://www.kaggle.com/competitions) competitions using neon
