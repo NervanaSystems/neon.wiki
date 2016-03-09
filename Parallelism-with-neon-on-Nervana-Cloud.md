@@ -9,7 +9,7 @@ In addition, Nervana's custom hardware will have much better support for model p
 
 ## Relevant Literature
 * J. Dean, [Large Scale Distributed Deep Networks](http://papers.nips.cc/paper/4687-large-scale-distributed-deep-networks.pdf) (ps-sync and ps-async)
-* N. Strom, [Scalable Distributed DNN Using Commodity GPUs](https://drive.google.com/file/d/0B6dKRGPLFSd0UGNOYkNaSC1UZTA/view?pli=1) (p2p-sync ?)
+* N. Strom, [Scalable Distributed DNN Using Commodity GPUs](https://drive.google.com/file/d/0B6dKRGPLFSd0UGNOYkNaSC1UZTA/view?pli=1) (p2p-sync)
 * M. Feng, [Distributed Deep Learning for Answer Selection](http://nlp.hivefire.com/articles/share/51969/) (all)
 * F. Niu, [Hogwild! A Lock-Free approach to parallelizing SGD](https://www.eecs.berkeley.edu/~brecht/papers/hogwildTR.pdf) (ps-async)
 * C. De Sa, [Taming the Wild: Unified Analysis of Hogwild!-Style algorithms](http://arxiv.org/pdf/1506.06438v2.pdf) (ps-async)
