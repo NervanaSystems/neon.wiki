@@ -19,6 +19,7 @@ We have many common and state of the art deep learning models ready for use with
 * [Blog posts](http://www.nervanasys.com/blog/)
     * Models
         * [Deep Reinforcement Learning with neon](http://www.nervanasys.com/deep-reinforcement-learning-with-neon/): Train neural networks to play Atari games
+        * [Using neon with OpenAI Gym](http://www.nervanasys.com/openai/): 
         * [Scene recognition using neon](http://www.nervanasys.com/using-neon-for-scene-recognition-mini-places2/)
     * Speed
         * [Neon with Multi-GPU on Nervana cloud](http://www.nervanasys.com/faster-training-in-neon-with-multiple-gpus-on-the-nervana-cloud/): Train neural nets 7.2x faster with multiple GPUs
