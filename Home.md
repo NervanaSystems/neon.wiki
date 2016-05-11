@@ -23,7 +23,7 @@ We have many common and state of the art deep learning models ready for use with
         * [Scene recognition using neon](http://www.nervanasys.com/using-neon-for-scene-recognition-mini-places2/)
     * Customer use-cases
         * [Blue River Technology](http://www.bluerivert.com/): [Convolutional Autoencoders for localizing stem-ground contact points in precision agriculture](http://www.nervanasys.com/customer-focus-blue-river-and-the-future-of-agricultural-robotics/)
-        * [http://www.nervanasys.com/industry-focus-serving-the-automotive-industry-with-the-nervana-platform/](Industry Focus: Serving the Automotive Industry with the Nervana Platform)
+        * [Industry Focus: Serving the Automotive Industry with the Nervana Platform](http://www.nervanasys.com/industry-focus-serving-the-automotive-industry-with-the-nervana-platform/)
     * Speed
         * [Neon with Multi-GPU on Nervana cloud](http://www.nervanasys.com/faster-training-in-neon-with-multiple-gpus-on-the-nervana-cloud/): Train neural nets 7.2x faster with multiple GPUs
         * [Neon on Kepler/AWS vs Titan/Nervana Cloud](http://www.nervanasys.com/neon-v1-2-release-kepler-aws-support-are-back-deep-resnets-and-more/): Train neural nets 70x faster on the Nervana cloud vs. AWS
