@@ -29,6 +29,7 @@ We have many common and state of the art deep learning models ready for use with
         * [Neon with Multi-GPU on Nervana cloud](http://www.nervanasys.com/faster-training-in-neon-with-multiple-gpus-on-the-nervana-cloud/): Train neural nets 7.2x faster with multiple GPUs
         * [Neon on Kepler/AWS vs Titan/Nervana Cloud](http://www.nervanasys.com/neon-v1-2-release-kepler-aws-support-are-back-deep-resnets-and-more/): Train neural nets 70x faster on the Nervana cloud vs. AWS
         * [Neon with Winograd achieves 2-3x speedups over cuDNN v4](http://www.nervanasys.com/winograd/)
+        * [Persistent RNN kernels](https://www.nervanasys.com/neon-v1-5-released/)
 * [Kaggle](https://www.kaggle.com/competitions) competitions using neon
     * [Whale challenge](https://github.com/anlthms/whale-2015)
     * [BCI challenge](https://www.kaggle.com/anlthms/grasp-and-lift-eeg-detection/convnet-0-89)
