@@ -12,6 +12,7 @@ We have many common and state of the art deep learning models ready for use with
 * Benchmarks by [Facebook](https://github.com/soumith/convnet-benchmarks) and [Baidu](http://svail.github.io/rnn_perf/)
 * neon [examples](https://github.com/NervanaSystems/neon/tree/master/examples)
 * neon [tutorials](http://neon.nervanasys.com/docs/latest/tutorials.html) and [docs](http://neon.nervanasys.com/)
+* neon [course](https://www.nervanasys.com/deep-learning-tutorials/)
 * [video](https://youtu.be/3lTti-RmeQQ) tutorial
     * [iPython Notebooks](https://github.com/NervanaSystems/meetup) used in the tutorial
     * [Slides](http://www.slideshare.net/nervanasys/presentations) from meet-ups & presentations
